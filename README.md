@@ -22,10 +22,8 @@
   <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/apachekafka/apachekafka-original.svg" alt="kafka" width="40" height="40"/>
 </p>
 
-<details>
-<summary><b>🚀 Which Frameworks do I use?</b></summary>
-I actively build software using Spring Boot, ReactJS, FastAPI, and Firebase[cite: 1].
-</details>
+#### Which frameworks do I use?
+<p>Spring Boot, Fast API, Node JS, Express JS, React JS, NextJS, MongoDB, Postgress SQL, Redis and Kafka.</p>
 
 ---
 
