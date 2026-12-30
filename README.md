@@ -12,6 +12,8 @@ Right now that's [Kevala](https://itsdaksh.dev/work/kevala). I want to know if a
 
 [NTT-VLSID](https://github.com/dakshdesai00/NTT-VLSID) does post-quantum crypto arithmetic right next to the SRAM. Verilog and Cadence Virtuoso, with Mitwa Goswami.
 
-[TraceKernel](https://github.com/dakshdesai00/zyrelyx-hackathon) lets AI agents ask to spend money but never decide. You can [try to break it](https://zyrelyx-hackathon.vercel.app).
+[Voice AI for Indian languages](https://github.com/Ninjacoder-vedant/rime-inter-iit) was our Inter IIT Tech Meet 15 project, on a problem from Rime Labs. It speaks Maithili, Hindi, Tamil and English, and reads prices, dates and names properly when they're mixed into a sentence.
+
+[Ecoinvest](https://github.com/dakshdesai00/ecoinvest-pathway-h3) was the one for Tech Meet 14. It tracks carbon markets from live news, prices and project registries, so answers don't come from last week's data.
 
 The rest is on [itsdaksh.dev](https://itsdaksh.dev). Mail me at [contact@itsdaksh.dev](mailto:contact@itsdaksh.dev) or find me on [LinkedIn](https://www.linkedin.com/in/dakshdesai00/).
