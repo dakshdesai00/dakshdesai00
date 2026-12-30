@@ -1,41 +1,17 @@
-# Myself Daksh Desai 👋!
+<a href="https://itsdaksh.dev"><img src="banner.svg" width="100%" alt="Daksh Desai"></a>
 
-## Also known as dakshdesai00 👾
+I'm in my third year at IIT Gandhinagar, doing electrical engineering with a minor in CS. I usually learn how something works by building a small version of it, which is how I ended up with my own kernel.
 
-* 🎓 Junior Undergraduate at Indian Institute of Technology Gandhinagar.
-* ⚡ Majoring in Electrical Engineering with a minor in Computer Science Engineering.
-* 💻 Passionate about building OS kernels in Rust, distributed systems, and machine learning.
-* 🏆 Placed 1st in the Software Development track at IITGN's HackRush.
-* 🎪 Design and Tech Coordinator for Blithchron'26 and Core member of Metis.
+Right now that's [Kevala](https://itsdaksh.dev/work/kevala). I want to know if a Linux scheduler does better when it can guess what a thread will need next, so I'm testing it with `sched_ext` and eBPF. In summer 2027 I'll be at Arista Networks as an SDE intern.
 
+**Start with these**
 
-### 🛠️ Languages & Tools I Forge With
+[ddos](https://github.com/dakshdesai00/ddos) is an OS for the Raspberry Pi in Rust. Daksh's Desai OS. Yes, on purpose. The notes I wrote along the way are in there too.
 
-<p align="left">
-  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/cplusplus/cplusplus-original.svg" alt="cplusplus" width="40" height="40"/>
-  <img src="https://raw.githubusercontent.com/devicons/devicon/refs/heads/master/icons/rust/rust-original.svg" alt="rust" width="40" height="40"/>
-  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/python/python-original.svg" alt="python" width="40" height="40"/>
-  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/java/java-original.svg" alt="java" width="40" height="40"/>
-  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/typescript/typescript-original.svg" alt="typescript" width="40" height="40"/>
-  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/postgresql/postgresql-original.svg" alt="postgresql" width="40" height="40"/>
-  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/docker/docker-original.svg" alt="docker" width="40" height="40"/>
-  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/apachekafka/apachekafka-original.svg" alt="kafka" width="40" height="40"/>
-</p>
+[swiftproto](https://github.com/dakshdesai00/swiftproto) is a C++17 serializer that reads strings without copying them. It beat Protobuf by 1.4x in my benchmark, and the README covers what you give up for that.
 
-#### Which frameworks do I use?
-<p>Spring Boot, Fast API, Node JS, Express JS, React JS, NextJS, MongoDB, Postgress SQL, Redis and Kafka.</p>
+[NTT-VLSID](https://github.com/dakshdesai00/NTT-VLSID) does post-quantum crypto arithmetic right next to the SRAM. Verilog and Cadence Virtuoso, with Mitwa Goswami.
 
----
+[TraceKernel](https://github.com/dakshdesai00/zyrelyx-hackathon) lets AI agents ask to spend money but never decide. You can [try to break it](https://zyrelyx-hackathon.vercel.app).
 
-
-
-### 📫 Let's Connect!
-
-<p align="left">
-  <a href="https://www.linkedin.com/in/dakshdesai00/" target="_blank">
-    <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/linkedin/linkedin-original.svg" alt="linkedin" width="40" height="40"/>
-  </a>
-  <a href="mailto:daksh.desai@iitgn.ac.in">
-    <img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="email" height="40"/>
-  </a>
-</p>
+The rest is on [itsdaksh.dev](https://itsdaksh.dev). Mail me at [contact@itsdaksh.dev](mailto:contact@itsdaksh.dev) or find me on [LinkedIn](https://www.linkedin.com/in/dakshdesai00/).
